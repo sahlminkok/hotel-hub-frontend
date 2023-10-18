@@ -24,8 +24,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "set PORT=3001&react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && set PORT=3001&react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -76,7 +76,6 @@
     "moduleNameMapper": {
       "axiosInstance": "<rootDir>/__mocks__/axios.js",
       "\\.(css|less|scss)$": "identity-obj-proxy"
-    },
-    "testEnvironment": "jsdom"
+    }
   }
 }
